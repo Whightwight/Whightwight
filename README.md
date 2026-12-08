@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/avatar.png" width="120" alt="Whightwight avatar">
+</p>
+
 # 你好，我是 Whightwight 👋
 
 > 记录学习、折腾项目，慢慢把想法变成代码。
